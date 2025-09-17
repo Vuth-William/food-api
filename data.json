@@ -1,0 +1,58 @@
+ [
+    {
+        "id":1,
+        "title":"Ah MOk",
+        "img":"https://walkaboutmonkey.com/wp-content/uploads/2018/10/Fish-Amok-optimized.png",
+        "dis":"KHMER FOOD",
+        "price":5
+    },
+    {
+        "id":2,
+        "title":"Nom Banhjok",
+        "img":"https://ct-blog-assets.camboticket.com/wp-content/uploads/2023/06/08164008/62361700_1042275959296150_7188721955724328960_n-1.jpg",
+        "dis":"KHMER FOOD",
+        "price":2
+    },
+     {
+        "id":3,
+        "title":"BroHok",
+        "img":"https://walkaboutmonkey.com/wp-content/uploads/2019/02/Prahok-Ktiss2-optimized.jpg",
+        "dis":"KHMER FOOD",
+        "price":4
+    },
+    {
+        "id":4,
+        "title":"Sach Ang",
+        "img":"https://media.istockphoto.com/id/516177554/photo/khmer-green-papaya-salad-bok-lahong.jpg?s=612x612&w=0&k=20&c=VownYw8LMu6VRF2f3eybgSnSd0k-Fm3VOYSyOCR9dCc=",
+        "dis":"KHMER FOOD",
+        "price":1
+    },
+     {
+        "id":5,
+        "title":"Kro Lan",
+        "img":"https://www.neverendingvoyage.com/wp-content/uploads/2014/04/kralan-cambodia-2.jpg",
+        "dis":"KHMER FOOD",
+        "price":2
+    },
+    {
+        "id":6,
+        "title":"ort dg",
+        "img":"https://www.196flavors.com/wp-content/uploads/2018/07/lap-khmer-1-FP.jpg",
+        "dis":"KHMER FOOD",
+        "price":2
+    },
+    {
+        "id":7,
+        "title":"kuy teav",
+        "img":"https://platform.philly.eater.com/wp-content/uploads/sites/8/chorus/uploads/chorus_asset/file/25347369/Screenshot_2024_03_21_at_2.09.46_AM.png?quality=90&strip=all&crop=1.0917030567686%2C0%2C97.816593886463%2C100&w=2400",
+        "dis":"KHMER FOOD",
+        "price":2
+    },
+    {
+        "id":8,
+        "title":"Bay srob",
+        "img":"https://live.staticflickr.com/6065/6085466381_eb223300ac_b.jpg",
+        "dis":"KHMER FOOD",
+        "price":1.5
+    }
+ ]
